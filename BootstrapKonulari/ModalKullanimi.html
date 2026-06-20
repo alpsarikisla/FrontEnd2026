@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>Modal Kullanımı</title>
+        <link href="bootstrap-5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#kutucuk"> Kutu Aç </button>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="kutucuk">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Modal Başlığı</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        Modal İçeriği
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Kapat</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

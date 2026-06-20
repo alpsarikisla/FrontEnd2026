@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <input type="text" id="tb_isim">
+        <label id="lbl_isim">Label İçeriği</label>
+        <button type="button" onclick="veriAl()">Yazdir</button>
+        <script>
+            function veriAl()
+            {
+                isim = document.getElementById("lbl_isim").innerText;
+                tbisim = document.getElementById("tb_isim").value;
+                console.log("Veri = " + tbisim)
+            }
+        </script>
+    </body>
+</html>

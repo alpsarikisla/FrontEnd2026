@@ -1,0 +1,83 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        if Kullanımı
+        <p id="sonuc"></p>
+        <br/>
+        <p id="saatsonuc"></p>
+        <br/>
+        <p id="gunsonuc"></p>
+        <br/>
+        <p id="andor"></p>
+        <script>
+            let yas = 22;
+            let metin = "";
+            if(yas < 18)
+            {
+                metin = "Ehliyet Alamazsın";
+            }
+            else
+            {
+                metin = "Ehliyet Alabilirsin";
+            }
+            document.getElementById("sonuc").innerText = metin
+            //--------------------------------------------
+            const saat = new Date().getHours();
+            let mesaj;
+
+            if(saat < 18) { mesaj = "İyi Günler";}
+            else{mesaj = "İyi Akşamlar";}
+            document.getElementById("saatsonuc").innerText = mesaj;
+             //--------------------------------------------
+            const gun = new Date().getDay();
+            let gunadi;
+            switch(gun)
+            {
+                case 0:
+                    gunadi = "Pazar";
+                    break;
+                case 1:
+                    gunadi = "Pazartesi";
+                    break;
+                case 2:
+                    gunadi = "Salı";
+                    break;
+                case 3:
+                    gunadi = "Çarşamba";
+                    break;
+                case 4:
+                    gunadi = "Perşembe";
+                    break;
+                case 5:
+                    gunadi = "Cuma";
+                    break;
+                case 6:
+                    gunadi = "Cumartesi";
+                    break;
+                default:
+                    gunadi = "tanımsız";
+                    break;
+            }
+
+            document.getElementById("gunsonuc").innerText = gunadi;
+             //--------------------------------------------
+            let age = 22
+            let ulke = "tr"
+            let ehliyetmesaj;
+            if(age >= 16 && ulke == "usa")
+            {
+                ehliyetmesaj = "Ehliyet Alabilirsiniz";
+            }
+            else if(age >= 18 && ulke == "tr")
+            {
+                ehliyetmesaj = "Ehliyet Alabilirsiniz";
+            }
+            else
+            {
+                ehliyetmesaj = "Ehliyet Alamazsınız"
+            }
+        </script>
+    </body>
+</html>

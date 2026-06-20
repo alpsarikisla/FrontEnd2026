@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <button onclick="elemanekle()">Ekle</button>
+        <ul id="liste"></ul>
+        <script>
+            let metin = "";
+            for(let i = 0; i < 10; i++)
+            {
+                metin += "<li>"+i +". eleman</li>"
+            }
+            document.getElementById("liste").innerHTML = metin;
+            function elemanekle()
+            {
+                document.getElementById("liste").innerHTML += "<li>eklenen eleman</li>"
+            }
+        </script>
+    </body>
+</html>

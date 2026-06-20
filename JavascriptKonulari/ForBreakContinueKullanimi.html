@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>For Break Continue Kullanimi</title>
+    </head>
+    <body>
+        <p id="ekran"></p>
+        <script>
+           /* let metin = "";
+            for(let i = 1; i < 10; i++)
+            {
+                if(i == 3)
+                {
+                    //break;
+                    continue;
+                }
+                metin += i*10 + "<br>";
+            }
+            document.getElementById("ekran").innerHTML = metin;*/
+        </script>
+        <script>
+            let metin = "";
+            dongu1: for(let i = 1; i < 5; i++)
+            {
+                dongu2: for(let j = 1; j < 5; j++)
+                {
+                    if(i == 3){continue dongu1; }
+                    metin += i+"."+j + "<br>";
+                }
+            }
+            document.getElementById("ekran").innerHTML = metin
+        </script>
+    </body>
+</html>

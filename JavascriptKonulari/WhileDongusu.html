@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <p id="ekran"></p>
+        <script>
+            let metin = "";
+            let sayac = 0;
+
+            /*do
+            {
+                metin += "Sayımız " + sayac + "<br>";
+                sayac++;
+            }
+            while(sayac < 10);*/
+
+             while(sayac < 10)
+             {
+                metin += "Sayımız " + sayac + "<br>";
+                sayac++;
+             }
+
+            document.getElementById("ekran").innerHTML = metin;
+        </script>
+    </body>
+</html>

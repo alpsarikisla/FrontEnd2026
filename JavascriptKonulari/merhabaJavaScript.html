@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+        <script></script>
+    </head>
+    <body>
+        <p>javascript html içerisinde kesinlikle şu etiketin içerisine yazılmalıdır diye 
+            bir kuralımız yoktur. Ben genellikle script etiketini sayfanın en altında 
+            kullanmayı tercih ediyorum.
+        </p>
+        <p id="ekran"></p>
+        <label id="etiket"></label>
+        <br>
+        <span id="sonuc"></span>
+        <script>
+            document.getElementById("ekran").innerHTML="<h2>Selam ben script tarafından gönderildim</h2>";
+            document.getElementById("etiket").innerText = "Selam ben metin olarak gönderildim"
+            sayi = 3 + 8;
+            document.getElementById("sonuc").innerText = sayi;
+            /*document.write(8+1);*/
+            /*document.write("Selam");*/
+            console.log("test içeriği");
+            window.alert("selam");
+            alert("merhaba");
+        </script>
+    </body>
+</html>

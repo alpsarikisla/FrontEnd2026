@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <Label>Sayı 1 = </Label><input type="text" id="tb_s1"><br>
+        <Label>Sayı 2 = </Label><input type="text" id="tb_s2"><br>
+        <button onclick="hesapla()">Hesapla</button>
+        <p id="sonuc"></p>
+        <script>
+            function hesapla()
+            {
+                if(document.getElementById("tb_s1").value == "")
+                {
+                    alert("Dikkat veri Boş");
+                }
+                else
+                {
+                    s1 = document.getElementById("tb_s1").value;
+                    s2 = document.getElementById("tb_s2").value;
+
+                    toplam = Number(s1) + Number(s2);
+                    fark = s1 - s2;
+                    carpim = s1 * s2;
+                    bolum = s1 / s2;
+
+                    document.getElementById("sonuc").innerHTML = "<ul><li> Toplam = "+
+                        toplam+"</li> <li> Fark = "+
+                            fark+"</li><li> Çarpım = "+
+                                carpim+"</li> <li> Bölüm = "+
+                                    bolum+"</li> </ul>"
+                }
+            }
+        </script>
+    </body>
+</html>

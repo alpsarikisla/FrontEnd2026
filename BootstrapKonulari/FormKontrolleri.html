@@ -1,0 +1,169 @@
+<html>
+
+<head>
+    <title></title>
+    <link href="bootstrap-5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container mt-3">
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Form Kontrolleri</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mt-3 mb-3">
+                                    <label class="form-label">Kimlik No</label>
+                                    <input type="text" class="form-control" placeholder="11 basamaklı kimlik numaranız">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="isim">İsim</label>
+                                        <input type="text" class="form-control" placeholder="Personel Adı">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="isim">Soyisim</label>
+                                        <input type="text" class="form-control" placeholder="Personel Soyadı">
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <label class="form-label" for="isim">Şehir</label>
+                                    <select class="form-select" placeholder="Seçiniz..." size="4">
+                                        <option>Seçiniz...</option>
+                                        <option>Ankara</option>
+                                        <option>İzmir</option>
+                                        <option>İstanbul</option>
+                                        <option>Bilecik</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mt-3 mb-3">
+                                    <label class="form-label">Departman</label>
+                                    <input class="form-control" list="departmanlistesi" name="departman" id="departman">
+                                    <datalist id="departmanlistesi">
+                                        <option>Muhasebe</option>
+                                        <option>Satış/Pazarlama</option>
+                                        <option>İnsan Kaynakları</option>
+                                        <option>AR-Ge</option>
+                                        <option>Usta</option>
+                                    </datalist>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <label class="form-label">Diller</label>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="checkbox" class="form-check-input" id="ingilizce">
+                                                <label class="form-check-label" for="ingilizce">İngilizce</label>
+                                            </div>
+                                        </div>
+                                         <div class="col">
+                                            <div class="form-check">
+                                                <input type="checkbox" class="form-check-input" id="almanca">
+                                                <label class="form-check-label" for="almanca">Almanca</label>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="checkbox" class="form-check-input" id="rusca">
+                                                <label class="form-check-label" for="rusca">Rusça</label>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="checkbox" class="form-check-input" id="cince">
+                                                <label class="form-check-label" for="cince">Çince</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <label class="form-label">Elemanlar</label>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="opt" id="eleman1">
+                                                <label class="form-check-label" for="eleman1">eleman1</label>
+                                            </div>
+                                        </div>
+                                         <div class="col">
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="opt" id="eleman2">
+                                                <label class="form-check-label" for="eleman2">eleman2</label>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="opt" id="eleman3">
+                                                <label class="form-check-label" for="eleman3">eleman3</label>
+                                            </div>
+                                        </div>
+                                        <div class="col">
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="opt" id="eleman4">
+                                                <label class="form-check-label" for="eleman4">eleman4</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" value="yes">
+                                        <label class="form-check-label">Bilgileri Onaylıyorum</label>
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="0,0">
+                                        <span class="input-group-text">₺</span>
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <div class="input-group">
+                                        <span class="input-group-text">Referans</span>
+                                         <input type="text" class="form-control" placeholder="isim">
+                                          <input type="text" class="form-control" placeholder="Soyisim">
+                                    </div>
+                                </div>
+                                 <div class="mt-3 mb-3">
+                                     <label class="form-label">Instagram</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">@</span>
+                                         <input type="text" class="form-control" placeholder="Kullanıcı Adı">
+                                          
+                                    </div>
+                                </div>
+                                 <div class="mt-3 mb-3">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="Ara">
+                                        <button class="btn btn-primary">Git</button>
+                                    </div>
+                                </div>
+                                <div class="mt-3 mb-3">
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" placeholder="150.000,00">
+                                        <button class="btn btn-success">Onay</button>
+                                        <button class="btn btn-danger">İptal</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button type="button" class="btn btn-success">Ekle</button>
+                        <button type="button" class="btn btn-secondary">Temizle</button>
+                        <a href="" class="float-end">Listeye Dön</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
