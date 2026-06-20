@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <p id="p1"> Ne yazsın İçinde!!! </p>
+        <div id="kutu" style="width: 250px; height: 250px; background-color: chartreuse;"></div>
+        <button onclick="degistir()">Değiştir</button>
+        <button onclick="yokEt()">Yok Et</button>
+        <button onclick="geriGetir()">Geri Getir</button>
+        <script>
+            function degistir()
+            {
+                document.getElementById("p1").style.color = "blue";
+                document.getElementById("kutu").style.width = "500px";
+            }
+            function yokEt()
+            {
+                 document.getElementById("kutu").style.visibility = 'hidden';
+            }
+            function geriGetir()
+            {
+                 document.getElementById("kutu").style.visibility = 'visible';
+            }
+        </script>
+    </body>
+</html>

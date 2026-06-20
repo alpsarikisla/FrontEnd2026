@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>Javascript DOM(Document Object Model)</title>
+        <style>
+            .maviEtiket
+            {
+                color: blue;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <p id="ekran"></p>
+        <p>Ben Bir Paragrafım</p>
+        <label class="maviEtiket">Mavi etiketli label</label><br>
+        <a href="#" class="maviEtiket">Mavi Etiketli Link</a><br>
+        <button onclick="degistir()">Değiştir</button>
+        <script>
+            const eleman = document.getElementById("ekran");
+            eleman.innerHTML = "<b style='color:red'> Selam Arkadaşlar </b>";
+
+            function degistir()
+            {
+                const paragraflar = document.getElementsByTagName("p");
+                paragraflar[1].innerHTML = "Ben script tarafından değiştirildim";
+
+                const siniflar = document.getElementsByClassName("maviEtiket");
+                siniflar[0].innerHTML = "Yazı Değiştirildi";
+            }
+        </script>
+    </body>
+</html>

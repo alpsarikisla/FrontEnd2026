@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Html Şablon</title>
+    </head>
+    <body>
+        <p id="ekran"></p>
+        <p id="personel"></p>
+        <script>
+            //const arabalar=["BMW", "Tofaş", "Honda", "Fiat", "Renault", "Tesla"];
+            /*const arabalar = [];
+            arabalar[0] = "BMW";
+            arabalar[1] = "Tofaş";
+            arabalar[2] = "Honda";
+            arabalar[3] = "Fiat";
+            arabalar[4] = "Renault";
+            arabalar[5] = "Tesla";*/
+
+            const arabalar = new Array("BMW", "Tofaş", "Honda", "Fiat", "Renault", "Tesla");
+            //arabalar.sort();
+            arabalar.push("BYD");
+            arabalar[arabalar.length] = "Ford";
+            arabalar[35] = "KIA";
+            document.getElementById("ekran").innerHTML = arabalar;
+
+            const personel = ["Murtaza", "Şuayipoğlu", 26];
+            personel.sort();
+            personel.reverse();
+            document.getElementById("personel").innerHTML = personel[0]+" "+ personel[1]+" "+ personel[2]
+        </script>
+    </body>
+</html>
