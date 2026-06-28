@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Callback Kullanımı</title>
+        
+    </head>
+    <body>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas et tempora quos laborum qui. Temporibus voluptate eligendi dolor placeat suscipit.</p>
+        <button id="gizle">Hide</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+             $(document).ready(function() {
+                $("#gizle").click(function(){
+                    $("p").hide(1000, function(){
+                        alert("Paragraf şu an gizlendi");
+                    });
+                });
+            });
+        </script>
+    </body>
+</html>

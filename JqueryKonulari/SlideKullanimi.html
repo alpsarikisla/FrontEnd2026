@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Slide Kullanımı</title>
+       <style>
+        #panel, #ekran{
+            padding: 5px;
+            text-align: center;
+            background-color: bisque;
+            border:1px solid silver;
+        }
+        #panel{
+            padding: 50px;
+        }
+       </style>
+    </head>
+    <body>
+       <div id="ekran">Panel açmak için tıklayınız</div>
+        <div id="panel"> Selam Dünyalı Biz Tostuz!!!</div>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+               $("#ekran").click(function(){
+                    //$("#panel").slideUp("slow");
+                    $("#panel").slideToggle("slow");
+               })
+            });
+        </script>
+    </body>
+</html>

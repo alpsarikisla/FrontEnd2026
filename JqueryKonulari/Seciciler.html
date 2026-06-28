@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>Jquery Nedir Nasıl Kullanılır</title>
+    </head>
+    <body>
+        <p>Ben Bir Paragrafım</p>
+        <p>Bende başka bir paragrafım</p>
+        <button>paragrafları yok etmek için tıklayınız</button>
+        <button>Başka Bir Butonum</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function(){
+                $("button").click(function(){
+                    $("p").hide();
+                }); 
+            });
+        </script>
+    </body>
+</html>

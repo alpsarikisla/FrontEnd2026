@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>Fade Kullanımı</title>
+        <style>
+            .kirmizi
+            {
+                width: 120px;
+                height: 120px;
+                display: none;
+                background-color: red;
+            }
+             .yesil
+            {
+                width: 120px;
+                height: 120px;
+                display: none;
+                background-color: green;
+            }
+             .mavi
+            {
+                width: 120px;
+                height: 120px;
+                display: none;
+                background-color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <button id="btn_fadein">FadeIn İçin Tıklayınız</button> <br><br>
+        <button id="btn_fadeout">FadeOut İçin Tıklayınız</button> <br><br>
+        <button id="btn_fadeToggle">FadeToggle İçin Tıklayınız</button> <br><br>
+
+        <div id="div1" class="kirmizi"></div>
+        <div id="div2" class="yesil"></div>
+        <div id="div3" class="mavi"></div>
+        
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+               $("#btn_fadein").click(function(){
+                    $("#div1").fadeIn();
+                    $("#div2").fadeIn("slow");
+                    $("#div3").fadeIn(3000);
+               });
+               $("#btn_fadeout").click(function(){
+                    $("#div1").fadeOut();
+                    $("#div2").fadeOut("slow");
+                    $("#div3").fadeOut(3000);
+               });
+               $("#btn_fadeToggle").click(function(){
+                    $("#div1").fadeToggle();
+                    $("#div2").fadeToggle("slow");
+                    $("#div3").fadeToggle(3000);
+               });
+            });
+        </script>
+    </body>
+</html>

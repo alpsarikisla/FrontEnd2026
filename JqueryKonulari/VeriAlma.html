@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Hide Show</title>
+    </head>
+    <body>
+        <p id="metin"> bu bir örnek metin hatta <b>kalın</b> yazılmış bir metin </p>
+        <button id="btn1">Metin getir</button>
+        <button id="btn2">HTML getir</button>
+        <hr>
+        <label>İsim</label><input type="text" id="tb_isim">
+        <button id="btn3">Değer Getir</button>
+        <hr>
+        <a id="link" href="https://www.google.com">Google'a git</a>
+        <button id="btn4">attribute getir</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+                $("#btn1").click(function(){
+                    alert("Metin = " + $("#metin").text());
+                });
+                $("#btn2").click(function(){
+                    alert("HTML = " + $("#metin").html());
+                });
+                $("#btn3").click(function(){
+                    alert("Değer = " + $("#tb_isim").val());
+                });
+                $("#btn4").click(function(){
+                    alert("Attribute = " + $("#link").attr("href"));
+                })
+            });
+        </script>
+    </body>
+</html>

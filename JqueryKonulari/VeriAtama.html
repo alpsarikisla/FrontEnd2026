@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Hide Show</title>
+    </head>
+    <body>
+        <p id="paragraf1"> Ben Bir Paragrafım </p>
+        <button id="btn1">Metin Ata</button>
+        <hr/>
+        <p id="paragraf2"> Ben Bir Paragrafım </p>
+        <button id="btn2">HTML Ata</button>
+        <hr/>
+        <label>isim:</label><input type="text" id="tb_isim">
+        <button id="btn3">value ata</button>
+        <hr/>
+        <img id="img_resim" src="Resimler/r2.jpg" style="width: 200px;">
+        <button id="btn4">Değiştir</button>
+         <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+               $("#btn1").click(function(){
+                    $("#paragraf1").text("Metin Atandı")
+               });
+               $("#btn2").click(function(){
+                    $("#paragraf2").html("<a href='#'>100000 TL kazanmak için tıkla</a>")
+               });
+               $("#btn3").click(function(){
+                    $("#tb_isim").val("selam ben geldim");
+               });
+                $("#btn4").click(function(){
+                    $("#img_resim").attr({"src":"Resimler/r1.jpg"});
+               });
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>Olay Metotları</title>
+    </head>
+    <body>
+        <p>ben bir paragrafım 1</p>
+        <p>ben bir paragrafım 2</p>
+        <p>ben bir paragrafım 3</p>
+        <input type="text" id="tb_isim">
+
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+           $(document).ready(function(){
+                /*$("p").click(function(){
+                    $(this).hide();
+                });*/
+                $("p").dblclick(function(){
+                    $(this).hide();
+                });
+                /*$("p").mouseenter(function(){
+                    alert("Evet ben bir paragrafım");
+                });*/
+                /*$("p").mouseleave(function(){
+                    alert("Hoşçakalın");
+                });*/
+                /*$("p").mousedown(function(){
+                    alert("Down");
+                });*/
+                /*$("p").mouseup(function(){
+                    alert("Up");
+                });*/
+                /*$("#tb_isim").focus(function(){
+                    $(this).css("background-color","aqua");
+                });
+                 $("#tb_isim").blur(function(){
+                    $(this).css("background-color","white");
+                });*/
+                /*$("p").on("click", function(){
+                    $(this).hide();
+                })*/
+               $("p").on({
+                mouseenter:function(){
+                    $(this).css("background-color","aqua");
+                },
+                mouseleave:function(){
+                    $(this).css("background-color","yellow");
+                },
+                click:function(){
+                    $(this).css("background-color","orange");
+                }
+               });
+           });
+        </script>
+    </body>
+</html>

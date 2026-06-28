@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>Hide Show</title>
+    </head>
+    <body>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas et tempora quos laborum qui. Temporibus voluptate eligendi dolor placeat suscipit.</p>
+        <button id="gizle">Hide</button><button id="goster">Show</button><button id="btn_toggle">Toggle</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+                $("#gizle").click(function(){
+                    $("p").hide(1000);
+                });
+                $("#goster").click(function(){
+                    $("p").show(1000);
+                });
+                $("#btn_toggle").click(function(){
+                     $("p").toggle(1000);
+                });
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>Jquery Nedir Nasıl Kullanılır</title>
+        <style>
+            .kutu{
+                background-color: aqua;
+                width: 200px;
+                height: 200px;
+                border: 1px solid #046969;
+                float: left;
+            }
+        </style>
+    </head>
+    <body>
+        <p>Ben Bir Paragrafım</p>
+        <p id="paragraf">Bende başka bir paragrafım</p>
+        <button id="btn_yoket">paragrafları yok etmek için tıklayınız</button>
+
+        <div>
+            <div class="kutu"></div>
+            <div class="kutu"></div>
+            <div class="kutu"></div>
+        </div>
+
+        <div style="clear: both;"></div>
+        <button id="btn_kutuYokEt">Kutu Yok Et</button>
+
+        <button id="btn_beniYokEt">Beni Yok Et</button>
+
+        <hr/>
+        <ul>
+            <li>1. eleman</li>
+            <li>2. eleman</li>
+            <li>3. eleman</li>
+            <li>4. eleman</li>
+        </ul>
+        <br>
+        <button id="btn_elemanYokEt">Eleman Yok Et</button>
+
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function(){
+                $("#btn_yoket").click(function(){
+                    $("#paragraf").hide();
+                });
+                $("#btn_kutuYokEt").click(function(){
+                    $(".kutu").hide();
+                });
+                $("#btn_beniYokEt").click(function(){
+                    $(this).hide();
+                });
+                $("#btn_elemanYokEt").click(function(){
+                    $("ul li:first").hide();
+                });
+            });
+        </script>
+    </body>
+</html>

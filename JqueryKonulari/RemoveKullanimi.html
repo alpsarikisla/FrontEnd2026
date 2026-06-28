@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>Append Prepend Kullanımı</title>
+    </head>
+    <body>
+       <div id="div1">
+            <img src="Resimler/r1.jpg" style="width: 200px;">
+            <br>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam quis quas expedita fuga commodi excepturi sit voluptates! Sunt cupiditate, est mollitia, quibusdam perspiciatis possimus, nihil labore officiis dolores adipisci aspernatur.
+       </div>
+       <button id="btn1">Sil</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+              $("#btn1").click(function(){
+                //$("#div1").remove();
+                $("#div1").empty();
+              });
+            });
+           
+        </script>
+    </body>
+</html>

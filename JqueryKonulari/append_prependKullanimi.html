@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Append Prepend Kullanımı</title>
+    </head>
+    <body>
+        <p id="p1">Ben dolu bir paragrafım</p>
+        <button id="btn1">Metin Ekle</button>
+        <button id="btn3">Metin Ekle 2</button>
+        <br>
+        <ol>
+            <li>Eleman 1</li>
+        </ol>
+        <button id="btn2">Eleman Ekle</button>
+        <button id="btn4">Eleman Ekle 2</button>
+        <hr/>
+        <button id="btn5" onclick="metinEkle()">Olmayan paragraflar görüyorum</button>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+               $("#btn1").click(function(){
+                    $("#p1").append("<b>Sonradan eklendim </b>")
+               });
+               $("#btn2").click(function(){
+                    $("ol").append("<li>Yeni Eleman Geldi</li>")
+               });
+                $("#btn3").click(function(){
+                    $("#p1").prepend("<b>Sonradan eklendim </b>")
+               });
+               $("#btn4").click(function(){
+                     $("ol").prepend("<li>Yeni Eleman Geldi</li>")
+               });
+               //append yerine before prepend yerine after komutu kullanılabilir
+            });
+            function metinEkle()
+            {
+                var txt1 = "<p>Selamlar ben Murtaza Şuayipoğlu instagramda 4 milyon takipçim var</p>";
+                var txt2 = $("<p></p>").text("Selam Ben Geldim");
+                var txt3 = document.createElement("p");
+                txt3.innerHTML= "Sonradan eklendim";
+                $("body").append(txt1, txt2, txt3);
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Slide Kullanımı</title>
+        
+    </head>
+    <body>
+       <button>Animasyon</button>
+       <!--<div id="div1" style="background-color: aquamarine; height: 100px; width: 100px; position: absolute;"></div>-->
+       <!--<div id="div2" style="background-color: aquamarine; height: 100px; width: 100px; position: absolute;"></div>-->
+       <div id="div3" style="background-color: aquamarine; height: 100px; width: 100px; position: absolute;"></div>
+        <script src="Assets/jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function() {
+               $("button").click(function(){
+                //$("#div1").animate({left:'300px'});
+                //$("#div2").animate({left:'300px', opacity:'0.5', height:'200px', width:'200px'})
+                $("#div3").animate({height:'+=150px',width:'+=150px'},"slow")
+               })
+            });
+        </script>
+    </body>
+</html>
